@@ -4,7 +4,7 @@
 
 # Hey there, I'm Roman 👋
 
-### Junior Frontend Developer | Fullstack Development Student
+### Junior Fullstack Developer
 
 I build responsive web interfaces using HTML5, CSS3, JavaScript and REST API integration.  
 Currently expanding my skills in React, TypeScript, Next.js, Node.js and modern fullstack architecture.
@@ -17,8 +17,8 @@ Currently expanding my skills in React, TypeScript, Next.js, Node.js and modern 
 
 ```txt
 🇺🇦 Ukrainian — Native
-🇵🇱 Polish — Upper-Intermediate
 🇬🇧 English — Beginner / improving
+🇵🇱 Polish — Upper-Intermediate
 ```
 
 ---
