@@ -174,9 +174,9 @@ Methodologies:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=romanhavryliuk&show_icons=true&theme=github_dark&hide_border=true" height="170" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=romanhavryliuk&theme=github_dark" height="170" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=romanhavryliuk&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Most Used Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=romanhavryliuk&theme=github_dark" height="170" alt="Top Languages by Repository" />
 
 </div>
 
@@ -192,7 +192,9 @@ Methodologies:
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=romanhavryliuk&style=for-the-badge&color=blue" alt="Profile views" />
+<a href="https://u8views.com/github/romanhavryliuk">
+  <img src="https://u8views.com/api/v1/github/profiles/222474017/views/day-week-month-total-count.svg" alt="Profile views" />
+</a>
 
 </div>
 
