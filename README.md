@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="110" alt="GitHub logo" />
+<img src="https://cdn.simpleicons.org/github/58A6FF" width="90" alt="GitHub logo" />
 
 # Hey there, I'm Roman 👋
 
@@ -10,17 +10,6 @@ I build responsive web interfaces using HTML5, CSS3, JavaScript and REST API int
 Currently expanding my skills in React, TypeScript, Next.js, Node.js and modern fullstack architecture.
 
 </div>
-
----
-
-## About Me
-
-- Junior Frontend Developer based in Łódź, Poland
-- Fullstack Development student at GoIT
-- Practical experience with responsive/adaptive layouts, semantic HTML, forms and REST API integration
-- Worked on team projects as Team Lead, Scrum Master and Frontend Developer
-- Focused on clean UI, structured code, Git/GitHub workflow and real-world project development
-- Currently improving React, TypeScript, Next.js, Zustand, Node.js and backend fundamentals
 
 ---
 
@@ -118,55 +107,6 @@ Currently expanding my skills in React, TypeScript, Next.js, Node.js and modern 
     </td>
   </tr>
 </table>
-
----
-
-## Core Skills
-
-```txt
-Frontend:
-- HTML5
-- CSS3
-- SCSS/SASS
-- JavaScript
-- TypeScript basics
-- React basics
-- Next.js basics
-- Responsive / Adaptive Design
-- Semantic HTML
-- Accessibility / ARIA basics
-- Forms
-- LocalStorage
-- REST API integration
-
-Backend:
-- Node.js basics
-- Express.js
-- Databases
-- Authentication
-- Validation
-- Filtering
-- Sorting
-- Pagination
-- Email handling
-- Image handling
-
-Tools:
-- Git
-- GitHub
-- Vite
-- npm
-- Figma
-- Axios
-- Fetch API
-- Trello
-
-Methodologies:
-- Scrum
-- Agile
-- Team Lead experience
-- Scrum Master experience
-```
 
 ---
 
