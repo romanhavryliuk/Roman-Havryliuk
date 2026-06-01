@@ -97,8 +97,8 @@ Currently expanding my skills in React, TypeScript, Next.js, Node.js and modern 
       <br>Forms
     </td>
     <td align="center" width="96">
-      <img src="https://cdn.simpleicons.org/zustand/white" width="48" height="48" alt="Zustand" />
-      <br>Zustand
+        <strong style="font-size: 28px;">🐻</strong>
+        <br>Zustand
     </td>
     <td align="center" width="96">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" />
@@ -174,15 +174,15 @@ Methodologies:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true" height="170" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=romanhavryliuk&show_icons=true&theme=github_dark&hide_border=true" height="170" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Most Used Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=romanhavryliuk&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Most Used Languages" />
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" height="170" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=romanhavryliuk&theme=github-dark-blue&hide_border=true" height="170" alt="GitHub Streak" />
 
 </div>
 
@@ -192,7 +192,7 @@ Methodologies:
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blue" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=romanhavryliuk&style=for-the-badge&color=blue" alt="Profile views" />
 
 </div>
 
@@ -202,7 +202,7 @@ Methodologies:
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/roman-havryliuk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roman-havryliuk)
 [![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/krokis_r)
 [![Email](https://img.shields.io/badge/Email-romanfest1221%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:romanfest1221@gmail.com)
 
