@@ -51,9 +51,21 @@ Currently expanding my skills in React, TypeScript, Next.js, Node.js and modern 
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React" />
       <br>React
     </td>
+    <td align="center" width="96">
+      <img src="https://cdn.simpleicons.org/nextdotjs/white" width="48" height="48" alt="Next.js" />
+      <br>Next.js
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" />
+      <br>Node.js
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.simpleicons.org/express/white" width="48" height="48" alt="Express.js" />
+      <br>Express.js
+    </td>
   </tr>
 
-  <tr>
+  <!-- <tr>
     <td align="center" width="96">
       <img src="https://cdn.simpleicons.org/nextdotjs/white" width="48" height="48" alt="Next.js" />
       <br>Next.js
@@ -78,9 +90,21 @@ Currently expanding my skills in React, TypeScript, Next.js, Node.js and modern 
       <img src="https://cdn.simpleicons.org/reactquery/FF4154" width="48" height="48" alt="TanStack Query" />
       <br>TanStack Query
     </td>
-  </tr>
+      </tr> -->
 
   <tr>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB" />
+      <br>MongoDB
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongoose/mongoose-original.svg" width="48" height="48" alt="Mongoose" />
+      <br>Mongoose
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.simpleicons.org/reactquery/FF4154" width="48" height="48" alt="TanStack Query" />
+      <br>TanStack Query
+    </td>
     <td align="center" width="96">
       <img src="https://cdn.simpleicons.org/reacthookform/EC5990" width="48" height="48" alt="Formik / Forms" />
       <br>Forms
